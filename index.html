@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DUEL OF SPEED</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<canvas id="game"></canvas>
+<div id="lights" class="hidden"><i></i><i></i><i></i><i></i><i></i></div>
+<div id="banner"></div>
+<p id="toast"></p>
+<div id="wallet" class="hidden">🪙 $ <span id="coins">0</span></div>
+<section id="menu" class="screen"><img src="assets/logo.svg" alt="" width="120"><h1>DUEL <em>OF</em> <b>SPEED</b></h1>
+<button id="btnPlay" class="big">▶ JOGAR</button><button id="btnShop" class="sub">🛒 LOJA</button><button id="btnStats" class="sub">📊 ESTATÍSTICAS</button><button id="btnSet" class="sub">⚙ CONFIGURAÇÕES</button></section>
+<section id="mode" class="screen hidden"><h2>QUANTOS JOGADORES?</h2><div class="row"><button id="mode1" class="big">1 JOGADOR<br><small>vs CPU</small></button><button id="mode2" class="big">2 JOGADORES<br><small>tela dividida</small></button></div><button id="modeBack" class="sub">‹ VOLTAR</button></section>
+<section id="lobby" class="screen hidden"><div id="lobbyBody"></div><button id="lobbyBack" class="sub">‹ VOLTAR</button></section>
+<section id="shop" class="screen hidden"><h2>🏠 GARAGEM</h2><div class="row"><button id="tabCar" class="tab on">CARRO</button><button id="tabUp" class="tab">UPGRADES</button></div>
+<div id="shopBody"></div><button id="shopBack" class="sub">‹ VOLTAR</button></section>
+<section id="stats" class="screen hidden"><h2>ESTATÍSTICAS</h2><div class="cards" id="statBody"></div><button id="statBack" class="sub">‹ VOLTAR</button></section>
+<section id="settings" class="screen hidden"><h2>CONFIGURAÇÕES</h2><button id="setSound" class="sub"></button><button id="setDist" class="sub"></button><button id="setReset" class="sub"></button><button id="setBack" class="big">VOLTAR</button></section>
+<section id="results" class="screen hidden"><h2>🏆 RESULTADO</h2><h2 id="winner" class="gold"></h2><div class="cards" id="stats2"></div><div id="prize"></div>
+<div class="row"><button id="btnAgain" class="big">JOGAR NOVAMENTE</button><button id="btnMenu" class="sub">MENU</button></div></section>
+<script src="script.js"></script><script src="ui.js"></script></body></html>
